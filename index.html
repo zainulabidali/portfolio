@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="ZainUl Abidali — Flutter & Web Developer crafting fast, scalable and user-friendly applications.">
+  <title>Zainul Abid Ali jk — Flutter & Web Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ===== CURSOR GLOW ===== -->
+  <div id="cursor-glow"></div>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-initials">JK</span>
+        <div class="loader-ring"></div>
+        <div class="loader-ring loader-ring-2"></div>
+      </div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loaderBar"></div>
+      </div>
+      <p class="loader-text">Initializing Experience</p>
+    </div>
+  </div>
+
+  <!-- ===== NAV ===== -->
+  <nav id="navbar" class="navbar-port">
+    <a href="#hero" class="nav-logo">JK</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="soundBtn" class="icon-btn" title="Toggle Sound">
+        <i class="fa fa-volume-xmark"></i>
+      </button>
+      <button id="themeBtn" class="icon-btn" title="Toggle Theme">
+        <i class="fa fa-sun"></i>
+      </button>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="mobile-menu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#services" class="mob-link">Services</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero" class="hero-section">
+    <canvas id="bg"></canvas>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-item">Flutter &amp; Web Developer · Mobile · Scalable Apps</p>
+      <h1 class="hero-headline reveal-item">
+        Building Smart<br>
+        <span class="gradient-text">Digital Solutions</span><br>
+        for Real-World <em>Needs</em>
+      </h1>
+      <p class="hero-sub reveal-item">
+        Crafting fast, scalable and user-friendly applications — from cross-platform mobile to modern web.
+      </p>
+      <div class="hero-cta reveal-item">
+        <a href="#projects" class="btn-primary-glow">
+          <span>View Projects</span>
+          <i class="fa fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn-ghost">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+
+    <div class="depth-orb orb-1"></div>
+    <div class="depth-orb orb-2"></div>
+    <div class="depth-orb orb-3"></div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section-port about-section">
+    <div class="container">
+      <div class="section-label reveal-up">// About Me</div>
+      <div class="about-grid">
+
+        <!-- Glass card -->
+        <div class="about-card glass-card reveal-up">
+          <div class="about-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-core">JK</div>
+          </div>
+          <h2 class="about-name">Zainul Abid Ali jk</h2>
+          <p class="about-role">Flutter &amp; Web Developer</p>
+          <div class="about-tags">
+            <span>Flutter</span>
+            <span>Firebase</span>
+            <span>JavaScript</span>
+            <span>UI/UX</span>
+          </div>
+          <div class="about-availability">
+            <span class="avail-dot"></span> Available for Projects
+          </div>
+        </div>
+
+        <!-- Bio text -->
+        <div class="about-text reveal-up">
+          <h3 class="about-heading">Passionate about building products that are fast, reliable, and intuitive.</h3>
+          <p>I am a passionate developer specializing in cross-platform mobile applications and modern web solutions. I
+            focus on performance, usability, and scalable architecture to build reliable digital products that solve
+            real-world problems.</p>
+          <p>From Flutter-powered mobile apps to Firebase-backed web platforms, I take ideas from concept to launch with
+            clean code and modern design practices.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num" data-target="4">0</span><span>+</span>
+              <p>Projects Shipped</p>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="3">0</span><span>+</span>
+              <p>Years Experience</p>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="5">0</span><span>+</span>
+              <p>Tech Stacks</p>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary-glow mt-4">
+            <span>Work With Me</span>
+            <i class="fa fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="section-port skills-section">
+    <div class="container">
+      <div class="section-label reveal-up">// Skills &amp; Technologies</div>
+      <h2 class="section-heading reveal-up">My Tech Stack</h2>
+      <p class="section-sub reveal-up">A curated set of tools I use to build fast, modern digital products</p>
+    </div>
+
+    <!-- 3D Skills Canvas -->
+    <div id="skills-canvas-wrapper" class="skills-canvas-wrapper">
+      <canvas id="skillsCanvas"></canvas>
+      <div id="skillTooltip" class="skill-tooltip"></div>
+    </div>
+
+    <!-- Categorized skills grid -->
+    <div class="container">
+      <div class="skills-categories reveal-up">
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <i class="fa fa-mobile-screen-button"></i>
+            <h4>Mobile Development</h4>
+          </div>
+          <div class="skill-cat-chips">
+            <div class="skill-chip"><i class="fas fa-mobile-alt"></i> Flutter</div>
+            <div class="skill-chip">Dart</div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <i class="fa fa-code"></i>
+            <h4>Frontend Development</h4>
+          </div>
+          <div class="skill-cat-chips">
+            <div class="skill-chip"><i class="fab fa-html5"></i> HTML5</div>
+            <div class="skill-chip"><i class="fab fa-css3-alt"></i> CSS3</div>
+            <div class="skill-chip"><i class="fab fa-js"></i> JavaScript</div>
+            <div class="skill-chip"><i class="fab fa-bootstrap"></i> Bootstrap</div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <i class="fa fa-server"></i>
+            <h4>Backend &amp; Cloud</h4>
+          </div>
+          <div class="skill-cat-chips">
+            <div class="skill-chip"><i class="fas fa-fire"></i> Firebase</div>
+            <div class="skill-chip"><i class="fas fa-plug"></i> REST API</div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <i class="fa fa-wrench"></i>
+            <h4>Dev Tools</h4>
+          </div>
+          <div class="skill-cat-chips">
+            <div class="skill-chip"><i class="fab fa-git-alt"></i> Git &amp; GitHub</div>
+            <div class="skill-chip"><i class="fas fa-bug"></i> Debugging</div>
+            <div class="skill-chip"><i class="fas fa-palette"></i> UI/UX</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="section-port projects-section">
+    <div class="container">
+      <div class="section-label reveal-up">// Featured Work</div>
+      <h2 class="section-heading reveal-up">Projects That Define Me</h2>
+      <p class="section-sub reveal-up">Real-world applications built with precision and purpose</p>
+
+      <div class="projects-grid">
+
+        <!-- JOBIFY -->
+        <div class="project-card-3d reveal-up" data-index="0">
+          <div class="card-inner">
+            <div class="card-mockup mockup-jobify">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-content">
+                <div class="mc-brand-label">JOBIFY</div>
+                <div class="mc-line"></div>
+                <div class="mc-job-list">
+                  <div class="mc-job-row">
+                    <div class="mc-job-dot"></div>
+                    <div class="mc-line short"></div>
+                  </div>
+                  <div class="mc-job-row">
+                    <div class="mc-job-dot"></div>
+                    <div class="mc-line short" style="width:50%"></div>
+                  </div>
+                  <div class="mc-job-row">
+                    <div class="mc-job-dot"></div>
+                    <div class="mc-line short" style="width:70%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card-body-port">
+              <span class="card-tag">Flutter · Firebase · Mobile</span>
+              <h4>Jobify — Job Platform</h4>
+              <p>A smart job application platform simplifying job discovery and application tracking. Features
+                categorized listings, real-time updates, and user-friendly navigation.</p>
+              <div class="card-features">
+                <span><i class="fa fa-check"></i> Categorized Listings</span>
+                <span><i class="fa fa-check"></i> Real-time Updates</span>
+                <span><i class="fa fa-check"></i> Application Tracker</span>
+              </div>
+              <a href="#" class="card-link">View Project <i class="fa fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="card-glow"></div>
+          </div>
+        </div>
+
+        <!-- Lottery Portal -->
+        <div class="project-card-3d reveal-up" data-index="1">
+          <div class="card-inner">
+            <div class="card-mockup mockup-lottery">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-content">
+                <div class="mc-lottery-nums">
+                  <span class="mc-ball">07</span>
+                  <span class="mc-ball">24</span>
+                  <span class="mc-ball">31</span>
+                  <span class="mc-ball ball-gold">★</span>
+                </div>
+                <div class="mc-line short" style="margin-top:12px"></div>
+                <div class="mc-colorbar" style="width:80%"></div>
+              </div>
+            </div>
+            <div class="card-body-port">
+              <span class="card-tag">Flutter · Firebase · Web</span>
+              <h4>Lottery Result Portal</h4>
+              <p>A digital platform providing lottery information, result publishing, and quick search features with a
+                clean and accessible interface.</p>
+              <div class="card-features">
+                <span><i class="fa fa-check"></i> Live Result Publishing</span>
+                <span><i class="fa fa-check"></i> Quick Search</span>
+                <span><i class="fa fa-check"></i> Accessible UI</span>
+              </div>
+              <a href="#" class="card-link">View Project <i class="fa fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="card-glow"></div>
+          </div>
+        </div>
+
+        <!-- Ecommerce -->
+        <div class="project-card-3d reveal-up" data-index="2">
+          <div class="card-inner">
+            <div class="card-mockup mockup-ecom">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-content">
+                <div class="mc-ecom-grid">
+                  <div class="mc-ecom-card">
+                    <div class="mc-ecom-img"></div>
+                    <div class="mc-line shorter"></div>
+                  </div>
+                  <div class="mc-ecom-card featured">
+                    <div class="mc-ecom-img"></div>
+                    <div class="mc-line shorter"></div>
+                  </div>
+                  <div class="mc-ecom-card">
+                    <div class="mc-ecom-img"></div>
+                    <div class="mc-line shorter"></div>
+                  </div>
+                  <div class="mc-ecom-card">
+                    <div class="mc-ecom-img"></div>
+                    <div class="mc-line shorter"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card-body-port">
+              <span class="card-tag">Flutter · Firebase · Mobile</span>
+              <h4>eCommerce Application</h4>
+              <p>A modern eCommerce solution with product browsing, secure checkout, and responsive UI optimized for
+                seamless shopping experiences.</p>
+              <div class="card-features">
+                <span><i class="fa fa-check"></i> Product Browsing</span>
+                <span><i class="fa fa-check"></i> Secure Checkout</span>
+                <span><i class="fa fa-check"></i> Responsive UI</span>
+              </div>
+              <a href="#" class="card-link">View Project <i class="fa fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="card-glow"></div>
+          </div>
+        </div>
+
+        <!-- JK Wave -->
+        <div class="project-card-3d reveal-up" data-index="3">
+          <div class="card-inner">
+            <div class="card-mockup mockup-media">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-content">
+                <div class="mc-player">
+                  <div class="mc-player-art"></div>
+                  <div class="mc-player-info">
+                    <div class="mc-line short" style="width:70%"></div>
+                    <div class="mc-line shorter" style="width:45%; opacity:0.5"></div>
+                  </div>
+                  <div class="mc-player-wave">
+                    <span style="height:30%"></span><span style="height:70%"></span>
+                    <span style="height:50%"></span><span style="height:90%"></span>
+                    <span style="height:60%"></span><span style="height:40%"></span>
+                    <span style="height:80%"></span><span style="height:55%"></span>
+                  </div>
+                  <div class="mc-player-controls">
+                    <i class="fa fa-backward"></i>
+                    <i class="fa fa-circle-play mc-play-btn"></i>
+                    <i class="fa fa-forward"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card-body-port">
+              <span class="card-tag">Flutter · Dart · Mobile</span>
+              <h4>JK Wave — Media Player</h4>
+              <p>A lightweight and modern media player designed for smooth audio playback with an intuitive interface
+                and optimized performance.</p>
+              <div class="card-features">
+                <span><i class="fa fa-check"></i> Smooth Audio Playback</span>
+                <span><i class="fa fa-check"></i> Intuitive Interface</span>
+                <span><i class="fa fa-check"></i> Optimized Performance</span>
+              </div>
+              <a href="#" class="card-link">View Project <i class="fa fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="card-glow"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section id="services" class="section-port services-section">
+    <div class="container">
+      <div class="section-label reveal-up">// What I Offer</div>
+      <h2 class="section-heading reveal-up">Services</h2>
+      <p class="section-sub reveal-up">End-to-end development services tailored to your product goals</p>
+
+      <div class="services-grid">
+
+        <div class="service-card glass-card reveal-up">
+          <div class="service-icon"><i class="fa fa-mobile-screen-button"></i></div>
+          <h4>Mobile App Development</h4>
+          <p>Cross-platform mobile apps with Flutter — native performance, beautiful UI, and seamless UX on iOS &amp;
+            Android.</p>
+        </div>
+
+        <div class="service-card glass-card reveal-up">
+          <div class="service-icon"><i class="fa fa-globe"></i></div>
+          <h4>Web Application Development</h4>
+          <p>Modern, interactive web applications built with clean HTML, CSS, JavaScript, and scalable architecture.</p>
+        </div>
+
+        <div class="service-card glass-card reveal-up">
+          <div class="service-icon"><i class="fa fa-paintbrush"></i></div>
+          <h4>UI Implementation &amp; Responsive Design</h4>
+          <p>Pixel-perfect responsive interfaces that look stunning across all screen sizes, built mobile-first.</p>
+        </div>
+
+        <div class="service-card glass-card reveal-up">
+          <div class="service-icon"><i class="fa fa-fire"></i></div>
+          <h4>Firebase Integration &amp; Backend</h4>
+          <p>Real-time databases, authentication, cloud functions, and hosting — all wired up with Firebase.</p>
+        </div>
+
+        <div class="service-card glass-card reveal-up">
+          <div class="service-icon"><i class="fa fa-gauge-high"></i></div>
+          <h4>Performance Optimization</h4>
+          <p>Profiling, refactoring, and tuning apps for speed, efficiency, and buttery-smooth interactions.</p>
+        </div>
+
+        <!-- Why Choose Me card -->
+        <div class="service-card why-card glass-card reveal-up">
+          <div class="service-icon"><i class="fa fa-star"></i></div>
+          <h4>Why Choose Me?</h4>
+          <ul class="why-list">
+            <li><i class="fa fa-check"></i> Clean &amp; scalable code practices</li>
+            <li><i class="fa fa-check"></i> Performance-focused development</li>
+            <li><i class="fa fa-check"></i> Mobile-first responsive design</li>
+            <li><i class="fa fa-check"></i> Reliable and user-friendly solutions</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section-port contact-section">
+    <div class="contact-bg-glow"></div>
+    <div class="container">
+      <div class="section-label reveal-up">// Let's Connect</div>
+      <h2 class="section-heading reveal-up">
+        Interested in working together or<br>
+        have a project idea?
+      </h2>
+      <p class="section-sub reveal-up">Let's build something <strong>impactful</strong> together.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-up">
+          <div class="contact-item glass-card-sm">
+            <i class="fa fa-envelope"></i>
+            <div>
+              <span>Email</span>
+              <a href="mailto:your@email.com">your@email.com</a>
+            </div>
+          </div>
+          <div class="contact-item glass-card-sm">
+            <i class="fa fa-location-dot"></i>
+            <div>
+              <span>Location</span>
+              <p>Your City, Country</p>
+            </div>
+          </div>
+          <div class="contact-item glass-card-sm">
+            <i class="fa fa-globe"></i>
+            <div>
+              <span>Website</span>
+              <a href="#">yourwebsite.com</a>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-btn" title="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form glass-card reveal-up" novalidate>
+          <div class="form-group-port">
+            <input type="text" id="contactName" class="form-input-port" placeholder=" " required>
+            <label for="contactName">Your Name</label>
+            <div class="input-glow-line"></div>
+          </div>
+          <div class="form-group-port">
+            <input type="email" id="contactEmail" class="form-input-port" placeholder=" " required>
+            <label for="contactEmail">Email Address</label>
+            <div class="input-glow-line"></div>
+          </div>
+          <div class="form-group-port">
+            <input type="text" id="contactSubject" class="form-input-port" placeholder=" ">
+            <label for="contactSubject">Project / Subject</label>
+            <div class="input-glow-line"></div>
+          </div>
+          <div class="form-group-port">
+            <textarea id="contactMessage" class="form-input-port" rows="4" placeholder=" " required></textarea>
+            <label for="contactMessage">Tell me about your project</label>
+            <div class="input-glow-line"></div>
+          </div>
+          <button type="submit" class="btn-primary-glow full-width" id="sendBtn">
+            <span id="sendBtnText">Send Message</span>
+            <i class="fa fa-paper-plane" id="sendBtnIcon"></i>
+          </button>
+          <div id="formSuccess" class="form-success hidden">
+            <i class="fa fa-check-circle"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer-port">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">ZA</span>
+        <p>© 2026 Zainul Abid ali JK · Flutter &amp; Web Developer</p>
+        <div class="footer-links">
+          <a href="#hero">Top</a>
+          <a href="#projects">Work</a>
+          <a href="#contact">Hire Me</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+
+  <script src="js/three-bg.js"></script>
+  <script src="js/skills-3d.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
